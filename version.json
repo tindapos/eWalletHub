@@ -1,0 +1,7 @@
+{
+  "version": "1.0.02",
+  "versionCode": 3,
+  "apkUrl": "https://github.com/tindapos/eWalletHub/releases/download/v1.0.2/app-release.apk",
+  "releaseNotes": "Syncs Android with web dashboard and reporting updates, adds Profit Report and audit date filters, and improves dashboard cards, modal dialogs, receipt scanning, and print previews.",
+  "releaseDate": "2026-12-11"
+}
