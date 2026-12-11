@@ -1,7 +1,7 @@
 {
-  "version": "1.0.03",
-  "versionCode": 4,
-  "apkUrl": "https://github.com/tindapos/eWalletHub/releases/download/v1.0.3/app-release.apk",
-  "releaseNotes": "Reorders the bottom navigation to Transact, Accounts, Dashboard, Reports, and Settings, with Dashboard centered.",
+  "version": "1.0.04",
+  "versionCode": 5,
+  "apkUrl": "https://github.com/tindapos/eWalletHub/releases/download/v1.0.4/app-release.apk",
+  "releaseNotes": "Adds an Android post-login update notice and improves receipt scanning with an OCR fallback. Refines Start of Day and cash-balance dialogs and destructive-action styling.",
   "releaseDate": "2026-12-11"
 }
