@@ -1,7 +1,7 @@
 {
-  "version": "1.0.09",
-  "versionCode": 10,
-  "apkUrl": "https://github.com/tindapos/eWalletHub/releases/download/v1.0.9/app-release.apk",
-  "releaseNotes": "Fixes Android transaction receipt preview taps and improves the Void/Refund modal backgrounds.",
+  "version": "1.0.10",
+  "versionCode": 11,
+  "apkUrl": "https://github.com/tindapos/eWalletHub/releases/download/v1.0.10/app-release.apk",
+  "releaseNotes": "Prevents adjustment cache collisions, fetches missing or invalid receipt records, and debounces transaction taps.",
   "releaseDate": "2026-12-12"
 }
